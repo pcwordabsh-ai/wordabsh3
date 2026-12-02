@@ -1,60 +1,171 @@
-<!öDOCTYPE HTML PUBLIC "HTML 5">
-<html>
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
 <head>
-<title>ÇäæÇÚ  İÚÇáíÊ  
-</title>
+    <meta charset="UTF-8">
+    
+    <title>Ø³Ø±ÙˆÙŠØ³ Ø±Ø¨Ø§Øª Ù… Ø­Ø±ÙÙ‡ Ø§ÙŠ</title>
+    
+    <style>
+        /* --- ØªÙ†Ø¸ÙŠÙ…Ø§Øª Ø¹Ù…ÙˆÙ…ÙŠ --- */
+        body {
+            font-family: 'Tahoma', sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1000px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 15px;
+        }
+
+        h1 { text-align: center; color: #2c3e50; }
+        h2 { text-align: center; color: #34495e; margin-top: 40px; }
+
+        /* --- Ø¨Ø®Ø´ ÙˆÙŠÚ˜Ú¯ÙŠÙ‡Ø§ (Features) --- */
+        .features {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        /* Ø§ÙŠÙ†Ø¬Ø§ Ú©Ù„Ø§Ø³ feature-item ØªØ¹Ø±ÙŠÙ Ø´Ø¯Ù‡ Ø§Ø³Øª */
+        .feature-item {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 10px;
+            width: 20%; /* Ø¹Ø±Ø¶ Ù‡Ø± Ø¢ÙŠØªÙ… */
+            text-align: center;
+            margin: 10px;
+            transition: transform 0.3s;
+        }
+
+        .feature-item:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-item h3 {
+            color: #e67e22;
+
+            font-size: 1.1em;
+        }
+
+        /* --- Ø¨Ø®Ø´ Ø¬Ø¯ÙˆÙ„ Ù‚ÙŠÙ…Øª (Price Table) --- */
+        .price-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .price-table th {
+            background-color: #2c3e50;
+            color: white;
+            padding: 12px;
+        }
+
+        .price-table td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .price-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .price-table tr:hover {
+            background-color: #e1f5fe;
+        }
+
+        /* Ú©Ù„Ø§Ø³Ù‡Ø§ÙŠ Ø±Ù†Ú¯ÙŠ Ø¨Ø±Ø§ÙŠ Ù‚ÙŠÙ…ØªÙ‡Ø§ */
+        .price-up { color: #27ae60; font-weight: bold; }
+        .price-down { color: #e74c3c; font-weight: bold; }
+
+        /* --- Ø¨Ø®Ø´ Ø¯Ú©Ù…Ù‡Ù‡Ø§ (Buttons) --- */
+        /* Ø§ÙŠÙ†Ø¬Ø§ Ú©Ù„Ø§Ø³ cta-button ØªØ¹Ø±ÙŠÙ Ø´Ø¯Ù‡ Ø§Ø³Øª */
+        .cta-button {
+            display: block;
+            width: 220px;
+            margin: 40px auto;
+
+            padding: 15px;
+            background-color: #e67e22;
+            color: white;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #d35400;
+        }
+
+        /* Ú©Ù„Ø§Ø³ Ø¯Ú©Ù…Ù‡Ù‡Ø§ÙŠ Ø¯Ø§Ø®Ù„ Ø¬Ø¯ÙˆÙ„ */
+        .buy-btn {
+            padding: 5px 15px;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 0.8em;
+        }
+
+        footer { text-align: center; margin-top: 40px; color: #bdc3c7; }
+    </style>
 </head>
-<style>
-BODY{line-height:10pt}
-H1{background-color:navy;text-align:center;color:white}
-H2{background-color:blue;text-align:center;color:red; font-family:tahoma;font-size:12pt}
+<body>
 
-</style>
-<body  alink="green" vlink="red"  link="blue">
-<h1> ÂãæÒÔ  word_ABSH
-</h1>
-<hr>
-<div align="center">
-ÂíÇ ãí ÎæÇåíÏ ÂãæÒÔ ÈÈíäíÏ ¿<br> 
-å äæÚ ÂãæÒÔí¿<br> <br>
-<a href="erbma.html"><br>ÂãæÒÔåÇí ãÇ:
-˜ÇãíæÊÑ
-ÎíÇØí
-ÒÈÇä
-<p> <br><br></a>
-ÓáÇã æ ÚÑÖ ÇÏÈ Èå ÔãÇ ÑÇãí<br><br>  Òíäå ãæÑÏ äÙÑ ÑÇ ÇäÊÎÇÈ ˜äíÏ : 
-<br><br><br><br>
-äæÚ æ Çíå æ ãŞØÚ ÑÇ ãÔÎÕ ˜äíÏ : <br><br><br><br>
-1-	ÏÇäÔ ÂãæÒ  <br><br><br><br>
-2-	ÏÇäÔÌæ   <br><br><br><br>
-3-	ÓÇíÑ <br><br><br><br>
-<br><br> ÑÇãí  Òíäå ãæÑÏ äÙÑ ÑÇ ÇäÊÎÇÈ <br><br>˜äíÏ : <br><br>
-4-	ÂãæÒÔ <br><br><br><br>
-5-	ÇíÌÇÏ İÇíá æíÇ Ñæå <br><br><br><br><br><br> </div> 
- 
-<div align="center">
-<H2> ÇÑÊÈÇØ ÏÑ ÑæÈí˜Ç  </H2>
-<pr><b>ÈÑÇí ËÈÊ äÇã æ ÇØáÇÚÇÊ ËÈÊ äÇã ÈÇ ãäÔí åãÇåä ˜äíÏ<b><br><br> <br><br>ÇäÌÇã Ñæå åÇí <b> ÊÇí æ æÑæÏ ÏÇÏå<br><br><br><b> ÏÑ ÈÑäÇãå åÇí ˜ÇÑÈÑÏí word powerpoint excell Èå ÕæÑÊ ÂäáÇíä æ ÏæÑ ˜ÇÑí 
-<br><br><a href="erbma.html">
-<b>åÑ˜ÌÇ åÓÊí æ åÑÒãÇä ˜å åÓÊ <br><br>ÂäáÇíä ÓİÇÑÔ ÈÏå æ ÂäáÇíä ÊÍæíá ÈíÑ <b><b></a>
-<b><br><br>íÇã ÑÓÇä ÑæÈí˜Ç<br>
-<br>
+    <div class="container">
+        
+        <header>
+            <h1>Ø®Ø¯Ù…Ø§Øª Ø§ÛŒÙ†ØªØ±Ù†ØªÛŒ </h1>
+            <p style="text-align:center;">Ù‡Ù… Ø¢Ù…ÙˆØ²Ø´ <br>Ù‡Ù… Ù‚Ø¨ÙˆÙ„ Ø³ÙØ§Ø±Ø´ </p>
+        </header>
 
-@b_amozesh<br><br> <br> @b_amozesh <br> <br> @b_amozesh <br> <br> @b_amozesh <br> <br> @b_amozesh <br>
-<br>09398541546<br>
-<br><br>íÇã ÑÓÇä ÑæÈí˜Ç 
- 
+        <!-- Ø¨Ø®Ø´ ÙˆÙŠÚ˜Ú¯ÙŠÙ‡Ø§: Ø­Ø§Ù„Ø§ Ú©Ù„Ø§Ø³Ù‡Ø§ Ø¯Ø± HTML Ø§Ø³ØªÙØ§Ø¯Ù‡ Ø´Ø¯Ù‡Ø§Ù†Ø¯ -->
+        <section class="features">
+            <div class="feature-item">
+                <h3>Ø®ÛŒØ§Ø·ÛŒ Ùˆ Ø¯ÙˆØ²Ù†Ø¯Ú¯ÛŒ </h3>
 
-<img src="pic/rrf.JPG" height="250" width="750"
-align="center">
-<br>
-<br>
-<br>
-<br>
-Èå ÒæÏí 
-<a href="pic\rrf.JPG">
-ÊÏÑíÓ ÑíÇÖí
- </a>
+                <p>Ø±Ø³Ù… Ø§Ù„Ú¯Ùˆ ÙˆØ¨Ø¯ÙˆÙ† Ø§Ù„Ú¯Ùˆ </p>
+            </div>
+            <div class="feature-item">
+                <h3>Ø²Ø¨Ø§Ù† Ù‡Ø§ÛŒ Ø®Ø§Ø±Ø¬Ù‡</h3>
+                <p>Ø¹Ø±Ø¨ÛŒ <br>Ø§Ù†Ú¯Ù„ÛŒØ³ÛŒ</p>
+            </div>
+            <div class="feature-item">
+                <h3>Ø¨Ø±Ù†Ø§Ù…Ù‡ Ù†ÙˆÛŒØ³ÛŒ</h3>
+                <p>HTML<br>CSS<br>C#</p>
+            </div>
+            <div class="feature-item">
+                <h3>Ø·Ø±Ø§Ø­ÛŒ</h3>
+                <p>Ù¾Ø§ÛŒØ§Ù† Ù†Ø§Ù…Ù‡ Ùˆ Ù…Ù‚Ø§Ù„Ù‡ <br>Ø±Ùˆ Ù†ÙˆÛŒØ³ÛŒ Ùˆ Ø§Ø±Ø§Ø¦Ù‡ </p>
+            </div>
+        </section>
+
+        <!-- Ø¨Ø®Ø´ Ø¬Ø¯ÙˆÙ„ -->
+         
+
+        <!-- Ø¯Ú©Ù…Ù‡ Ø§ØµÙ„ÙŠ: Ø­Ø§Ù„Ø§ Ú©Ù„Ø§Ø³ cta-button Ø¯Ø± HTML ÙˆØ¬ÙˆØ¯ Ø¯Ø§Ø±Ø¯ -->
+        <a href="erbma.html" class="cta-button"><br>Ù‡Ù…ÛŒÙ† Ø§Ù„Ø§Ù† Ø¯Ø±Ø®ÙˆØ§Ø³Øª Ø®ÙˆØ¯ Ø±Ø§ Ø«Ø¨Øª Ú©Ù†ÛŒØ¯ </a>
+
+        <footer>
+            <p>&copy; 1402 - Ø·Ø±Ø§Ø­ÙŠ Ø´Ø¯Ù‡ Ø¨Ø±Ø§ÙŠ Ø·Ø±Ø§Ø­Ø§Ù†  Ø­Ø±ÙÙ‡ Ø§ÙŠ</p>
+        </footer>
+
+    </div>
 
 </body>
 </html>
